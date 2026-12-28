@@ -116,7 +116,7 @@ Pi reads `~/.pi/agent/mcp.json` and trusted projects' `.pi/mcp.json`. Diagnose w
 
 ## Operator menu
 
-In Pi with the adapter, **`/gateway`** opens the menu for services, agent context, packages, tool call history and connection. **`/pi-services`** opens services directly. Use arrows/Enter to navigate, **Tab** for a service's settings and **Escape** to go back.
+In Pi with the adapter, **`/gateway`** opens the menu for services, agent context, packages, tool call history and connection. **`/pi-services`** opens services, or recovery when disconnected. Use arrows/Enter to navigate, **Tab** for a service's settings and **Escape** to go back.
 
 `gateway_tools` discovers model-callable tools; `gateway_call` calls names such as
 `example__read_file`. Menus/panels stay outside model context; explicit tool results still reach the
@@ -131,8 +131,9 @@ model.
   launches in all sessions sharing the config; running services stay unchanged until a restart.
 - [Child-server settings](docs/operator-menu.md#child-server-settings): valid edits save
   automatically. Never put a token value in the config.
-- [Package manager](docs/operator-menu.md#package-manager): **Auto update: On** authorizes downloads
-  and builds at startup without per-update prompts. Read the [package guide](docs/packages.md) first.
+- [Package manager](docs/operator-menu.md#package-manager): **Auto update: On** authorizes gateway and
+  service downloads and builds at startup **and `/reload`** without per-update prompts, and can update
+  local checkouts in place. Read the [package guide](docs/packages.md) first.
 
 ## Integrations
 
